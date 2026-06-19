@@ -1,0 +1,15 @@
+best_ocr_v2 模型可视化报告
+评估样本: 974 (test 集前 1000 张)
+完全匹配率: 75.67% (737/974)
+字符准确率: 93.56% (7197/7692)
+
+生成图片:
+  01_training_curve.png
+  02_position_accuracy.png
+  03_digit_confusion.png
+  04_letter_confusion.png
+  05_province_confusion.png
+  06_full_confusion.png
+  07_detection_results.png
+  08_error_analysis.png
+  09_single_detections.png

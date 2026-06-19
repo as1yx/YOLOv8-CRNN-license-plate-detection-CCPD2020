@@ -1,0 +1,7 @@
+# CCPD 车牌检测数据集配置
+train: C:\Users\29335\Desktop\CCPD2020\yolov3_plate_detection/dataset/images/train
+val: C:\Users\29335\Desktop\CCPD2020\yolov3_plate_detection/dataset/images/val
+test: C:\Users\29335\Desktop\CCPD2020\yolov3_plate_detection/dataset/images/test
+
+nc: 1
+names: ['plate']

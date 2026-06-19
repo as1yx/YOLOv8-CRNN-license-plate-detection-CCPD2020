@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ============================================
+# 训练好的模型文件 (.pt) - 不进 git，README 里给下载说明
+# ============================================
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# 但 ocr_model/training_history_v2.json 这种元数据要传
+!ocr_model/*.json
+
+# ============================================
+# 数据集
+# ============================================
+dataset/
+ccpd_green/
+cropped_plates/
+
+# ============================================
+# 训练输出 / 中间产物
+# ============================================
+runs/
+results/
+results_ocr/
+debug_crops/
+model_comparison/
+visualization/
+visualization_old94/
+
+# visualization_v2 是最终成果, **要传**!
+
+# ============================================
+# 日志 / 临时文件
+# ============================================
+*.log
+*.tmp
+*.bak
+nohup.out
+.DS_Store
+
+# ============================================
+# 系统 / 杂项
+# ============================================
+*.csv.bak
+*.jpg.bak
